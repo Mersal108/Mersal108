@@ -130,7 +130,7 @@ Production backend for fintech products and internal tools: APIs, auth and permi
 
 <img src="./assets/vhs-divider.svg" width="100%" alt="" />
 
-## Exhibits E through H: the GitHub record.
+## Exhibits E through J: the GitHub record.
 
 <div align="center">
 
@@ -143,11 +143,9 @@ Production backend for fintech products and internal tools: APIs, auth and permi
 
 <br /><br />
 
-<img src="https://raw.githubusercontent.com/Mersal108/Mersal108/output/language-koi.svg" width="100%" alt="My top languages as koi, each sized by how much I use it" />
+<img src="https://raw.githubusercontent.com/Mersal108/Mersal108/output/vhs-ratings.svg" width="100%" alt="Tonight's ratings: my top languages by share of code" />
 
-<img src="https://raw.githubusercontent.com/Mersal108/Mersal108/output/contribution-pond.svg" width="100%" alt="My contribution graph as a koi pond: one lily pad for each day I contributed" />
-
-<sub><i>Exhibit H was entered into evidence as a koi pond. The court allowed it.</i></sub>
+<img src="https://raw.githubusercontent.com/Mersal108/Mersal108/output/vhs-court-calendar.svg" width="100%" alt="The court record: my contribution calendar for the last 12 months" />
 
 </div>
 
